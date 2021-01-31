@@ -3,3 +3,4 @@ In detail this will describe the plugin and what exactly you can do. This should
 
 ## Pages
 - [Config Information](https://github.com/Twocoolguy/BrickThrower/wiki/Config)
+- [Commands and Permissions](https://github.com/Twocoolguy/BrickThrower/wiki/Commands-and-Permissions)
