@@ -1,6 +1,8 @@
 # Config
 In this page we will be describing everything in the Config and what you can do with it.
 
+[Home Page](https://github.com/Twocoolguy/BrickThrower/wiki)
+
 ## Version Differences
 In 1.13, item ids were changed. This has caused the config to be different on versions 1.12 and below. For the config options "items" and "default-item" they will be different and what you need to supply for different versions will be different. 
 For items 1.12 and below you can find them all here: https://helpch.at/docs/1.12.2/index.html?org/bukkit/Material.html
@@ -54,3 +56,4 @@ This basically is a number in seconds of how long until after the item is thrown
 ## item-damage
 This config option is the damage that is done to a livingentity (cow, enderman, player, [while alive]) when it comes into contact with the item that is thrown. You can do any double number you want. If the number is 0.0 or under damaging of livingentities will be disabled. 
 
+[Home Page](https://github.com/Twocoolguy/BrickThrower/wiki)
