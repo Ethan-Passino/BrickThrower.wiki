@@ -12,6 +12,8 @@ To get items from a specific version: https://helpch.at/docs/spigot_version/inde
 ## Default Config
 On versions 1.13 and above this is what the default config (config.yml) looks like:
 ```
+allow-interacts: false
+allow-guis: false
 item-damage: 0.0
 item-disappear-time: 2
 item-name: Heavy Brick
@@ -33,6 +35,8 @@ items:
 default-item: CLAY_BRICK
 item-disappear-time: 2
 item-damage: 0.0
+allow-interacts: false
+allow-guis: false
 ```
 
 ## bricks-given
@@ -55,5 +59,11 @@ This basically is a number in seconds of how long until after the item is thrown
 
 ## item-damage
 This config option is the damage that is done to a livingentity (cow, enderman, player, [while alive]) when it comes into contact with the item that is thrown. You can do any double number you want. If the number is 0.0 or under damaging of livingentities will be disabled. 
+
+## allow-interacts
+This is basically a flag that will either allow or deny interactions with brickthrower items. The default value is set to false.
+
+## allow-guis
+This config option is a flag that will either allow or deny gui brickthrower item prevention. The default value is set to false.
 
 [Home Page](https://github.com/Twocoolguy/BrickThrower/wiki)
