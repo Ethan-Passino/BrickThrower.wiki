@@ -18,7 +18,8 @@ You can not really do *too* much with the bricks. You can throw bricks at any li
 There are some things that we prevent you from doing so you cannot use the items obtained from this plugin in a cheating way.
 - You cannot craft with any of the items from brickthrower. It will always set the result to air.
 - You cannot eat any items obtained from brickthrower. It will play the animation but it will not let you finish eating it.
-- You cannot place any items obtained from brickthrower. It will look like you place it for barely a second and then it will disappear. 
+- You cannot place any items obtained from brickthrower. It will look like you place it for barely a second and then it will disappear.
+And many other things. There are many to list but some can be disabled within the config.
 
 
 [Home Page](https://github.com/Twocoolguy/BrickThrower/wiki)
