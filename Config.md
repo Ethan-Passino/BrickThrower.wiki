@@ -12,6 +12,7 @@ To get items from a specific version: https://helpch.at/docs/spigot_version/inde
 ## Default Config
 On versions 1.13 and above this is what the default config (config.yml) looks like:
 ```
+requires-command: true
 allow-interacts: false
 allow-guis: false
 item-damage: 0.0
@@ -26,6 +27,7 @@ reload-enabled: true
 ```
 On versions 1.12 and below, it looks like this:
 ```
+requires-command: true
 bricks-given: 10
 reload-enabled: true
 item-name: Heavy Brick
@@ -65,5 +67,8 @@ This is basically a flag that will either allow or deny interactions with brickt
 
 ## allow-guis
 This config option is a flag that will either allow or deny gui brickthrower item prevention. The default value is set to false.
+
+## requires-command
+This config option is a flag that determines if bricks from the command are the only ones that can be thrown. If this is set to false, any brick can be thrown. If it is set to true only bricks/items from the command /brickthrower get will work. The default value is set to true. 
 
 [Home Page](https://github.com/Twocoolguy/BrickThrower/wiki)
