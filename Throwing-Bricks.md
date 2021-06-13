@@ -7,7 +7,7 @@ This page will dive into detail about how to throw bricks from /brickthrower get
 ## How to Throw Bricks
 It is very simple to throw the bricks (or any item from brickthrower):
 
-1. First get the item that you can throw. You cannot throw just any item, you must get them from our plugin. Do /brickthrower get [material] (/brickthrower list to list the materials you can use).
+1. First get the item that you can throw. You cannot throw just any item, you must get them from our plugin. Do /brickthrower get [material] (/brickthrower list to list the materials you can use). (If you have the requires-command config option set to false, you can also throw any brick).
 2. After that you will be given bricks that you can throw. To throw bricks simply right click with the item in your mainhand or (on 1.9+) in your offhand.
 That is it!
 
