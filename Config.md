@@ -24,6 +24,8 @@ items:
 default-item: BRICK
 bricks-given: 10
 reload-enabled: true
+item-velocity-multiplier: 1.0
+kb-velocity-multiplier: 1.0
 ```
 On versions 1.12 and below, it looks like this:
 ```
@@ -39,6 +41,8 @@ item-disappear-time: 2
 item-damage: 0.0
 allow-interacts: false
 allow-guis: false
+item-velocity-multiplier: 1.0
+kb-velocity-multiplier: 1.0
 ```
 
 ## bricks-given
@@ -70,5 +74,11 @@ This config option is a flag that will either allow or deny gui brickthrower ite
 
 ## requires-command
 This config option is a flag that determines if bricks from the command are the only ones that can be thrown. If this is set to false, any brick can be thrown. If it is set to true only bricks/items from the command /brickthrower get will work. The default value is set to true. 
+
+## item-velocity-multiplier
+This config option allows you to change the velocity of the item when it is thrown based on the multiplier.
+
+## kb-velocity-multiplier
+This config option allows you to change the knock back velocity an entity takes when it is hit by an item from the plugin.
 
 [Home Page](https://github.com/Twocoolguy/BrickThrower/wiki)
